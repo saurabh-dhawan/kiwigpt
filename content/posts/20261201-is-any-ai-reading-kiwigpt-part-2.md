@@ -62,7 +62,7 @@ Four predictions, and I would like to say I did well, but
 |---|---|---|
 | Training bots will be the biggest AI visitors, GPTBot and ClaudeBot together beating everyone else | **Wrong** | ClaudeBot managed 18 in a day. GPTBot is not even in the top 20. Meta, Amazon and ByteDance are all far ahead. |
 | Live fetches will total fewer than five in the week | **Wrong** | Claude-User alone showed up 25 times in one day. |
-| AI bots will outnumber my human readers | **Probably right** | The named AI crawlers I can see add up to well over 3,600 requests. See below for the humans. |
+| AI bots will outnumber my human readers | **Right** | The named AI crawlers I can see add up to well over 3,600 requests. Google Analytics found 131 active users. Requests and users are different things, but the gap is not subtle. |
 | The most-read thing will be robots.txt or the RSS feed, not a post | **Half right** | Not a post, correct. But the homepage won with 977 requests, robots.txt came second with 714, and the RSS feed did not make the top 20. |
 
 One and a half out of four. If I were a batsman, I would be dropped for the next match, though possibly given a pat on the back for effort.
@@ -71,7 +71,11 @@ About that second one. Some of those 25 Claude-User visits might be me, asking C
 
 ## How many humans, then?
 
-I cannot count humans directly, because Cloudflare cannot tell a person from a convincing bot. But one path gives a hint. The address /cdn-cgi/rum is a tiny measuring script from Cloudflare itself, and real browsers run it while simple scrapers mostly do not. It was requested 275 times in the eight days, against 25,865 requests in total. About one percent. Rough, and not every human runs it, but you see the shape.
+Cloudflare cannot tell a person from a convincing bot, so for this I asked Google Analytics, which only counts browsers that actually run its script. Over the last seven days it showed **131 active users**. Ad blockers and privacy settings hide some people, so the true figure is a little higher, but it is nowhere near 25,865.
+
+There is a second hint, and the two roughly agree. The address /cdn-cgi/rum is a tiny measuring script from Cloudflare itself, and real browsers run it while simple scrapers mostly do not. It was requested 275 times in the eight days, which is about what 131 people reading a couple of pages each would produce.
+
+If my blog were a cricket ground, there would be 131 people in the stands and some 25,000 requests pacing the boundary rope in a Chrome 131 costume.
 
 Part 1, the post about whether anyone reads me, was requested 59 times. I would like to say humans. See above.
 
@@ -81,7 +85,7 @@ Do one thing, just look at your own numbers before believing anyone's claims abo
 
 The practical points are simple. The polite bots are a minority, so robots.txt asks nicely of the ones who were going to behave anyway. The live-fetch bot exists, and it does come. And a quiet blog on a free plan can still learn a lot in eight days, if it is willing to be wrong in public.
 
-A week before this, I could not prove a single reader. Now I know that Meta reads me thousands of times, that someone with an old Chrome and a lot of stamina reads me even more, and that at least once, a person somewhere asked an AI a question, and it came to my little site to find the answer. None of them has left a comment. They are, nonetheless, the most devoted readers I have ever had.
+A week before this, I could not prove a single reader. Now I know that 131 real humans came by, that Meta reads me thousands of times, that someone with an old Chrome and a lot of stamina reads me even more, and that at least once, a person somewhere asked an AI a question, and it came to my little site to find the answer. None of them has left a comment. They are, nonetheless, the most devoted readers I have ever had.
 
 ---
 
