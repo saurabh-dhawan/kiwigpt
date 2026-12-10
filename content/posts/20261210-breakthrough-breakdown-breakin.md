@@ -65,17 +65,17 @@ And then the frequency. My bet, and my record with bets is poor (my last post sc
 
 ## The physical world is next in the queue
 
-We, with plain human intelligence, built machines that conquered big pieces of the physical world. Ploughs, ships, aeroplanes, dams, cities. So what can a human with AI intelligence do? And then the third question, the one I cannot answer: what can AI itself do?
+We, with plain human intelligence, built machines that conquered land, sea and sky. So what can a human with AI intelligence do? And what can AI itself do?
 
-The bridge is already standing. UNSW's Professor Richard Buckland reminded ABC readers that about a month ago supermarket chains in Europe reported a cyber incident that changed fridge and freezer temperatures. A digital break-in, and the freezers changed their minds. At Woolworths the distribution centres went to manual processes, in a network the Transport Workers' Union says moves about 4,000 truckloads a day. Digital problems grow physical boots very fast. Buckland's practical advice was to keep a few extra tubs of ice cream in the freezer, which is the first cyber security tip I have ever followed with enthusiasm.
+Elon Musk wants to build [a million humanoid robots a year](https://www.rnz.co.nz/news/business/585438/elon-musk-is-betting-tesla-s-future-isn-t-about-cars-at-all), and Tesla has already converted its Fremont car line for the job. Whether he gets there is another matter, Elon timelines being what they are. But a million bots is not a demo, it is a workforce, and nobody has written their leave policy yet. I wrote about where a fleet like that could lead in [The Chaos Before the Abundance](https://www.kiwigpt.co.nz/posts/20260802-the-chaos-before-abundance/).
 
 The first two questions I can see from here. The third one I cannot, and that is exactly why I am writing it down.
 
 ## The defenders also have a piano
 
-Rachel Noble, a former head of the Australian Signals Directorate, said Australia needs access to frontier AI models for defence, because they can find and block weaknesses faster than humans can. The same piano sits in the defenders' hall too.
+I was chatting with my architecture head, SM, and he was in a super optimistic mood that day. His point was simple: the good guys have the same tools too. Rachel Noble, a former head of the Australian Signals Directorate, says much the same: frontier AI models can find and block weaknesses faster than humans can. So the same piano sits in the defenders' hall too.
 
-So learn it. Practise the scales nobody claps for, the boring prompts, the careful checking, the habit of asking what could go wrong. And honestly, if one mathematician and one model can open a door that stayed shut for 167 years, then the door with the cure behind it cannot be very far, and on the day it opens, I hope the one at the keys is someone who started exactly like us, badly, with one finger, and who simply kept
+But it is not that owning a piano makes you a musician, only that it makes music possible. A piano nobody practises on is just furniture. So we all need to get better, and the defenders most of all. Practise the scales nobody claps for, the boring prompts, the careful checking, the habit of asking what could go wrong. And honestly, if one mathematician and one model can open a door that stayed shut for 167 years, then the door with the cure behind it cannot be very far, and on the day it opens, I hope the one at the keys is someone who started exactly like us, badly, with one finger, and who simply kept
 
 ---
 
